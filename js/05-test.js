@@ -4,20 +4,7 @@
 // # I dati: sono già pronti, non cambiarli. Per le altre prove di "Come verifichi" aggiungi un array sotto.
 const esitiTest = [true, true, false, true];
 
-/*
-  QUALE METODO? (una risposta per ogni domanda della traccia)
-  Voglio:
-  Metodo:
-  Restituisce:
-
-  STEPS
-  1 -
-  2 -
-  3 -
-*/
-
-// # Il tuo codice
-
-
-// # Le prove: una riga di console.log per ogni caso di "Come verifichi"
-
+const tuttiSuperati = esitiTest.every((esito) => esito === true);
+console.log(tuttiSuperati);
+const almenoUnoFallito = esitiTest.some((esito) => esito === false);
+console.log(almenoUnoFallito);

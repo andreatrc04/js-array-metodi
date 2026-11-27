@@ -4,20 +4,7 @@
 // # I dati: sono già pronti, non cambiarli. Per le altre prove di "Come verifichi" aggiungi un array sotto.
 const elencoCitta = ['Roma', 'New York', 'Milano', 'Los Angeles', 'Napoli'];
 
-/*
-  QUALE METODO? (una risposta per ogni domanda della traccia)
-  Voglio:
-  Metodo:
-  Restituisce:
-
-  STEPS
-  1 -
-  2 -
-  3 -
-*/
-
-// # Il tuo codice
-
-
-// # Le prove: una riga di console.log per ogni caso di "Come verifichi"
-
+const cittaConPiuParole = elencoCitta.some((citta) => citta.includes(" "));
+console.log(cittaConPiuParole)
+const listaCittaConPiuParole = elencoCitta.filter((citta) => citta.includes(" "))
+console.log(listaCittaConPiuParole)

@@ -4,20 +4,7 @@
 // # I dati: sono già pronti, non cambiarli. Per le altre prove di "Come verifichi" aggiungi un array sotto.
 const prezziOriginali = [10, 25, 4.5, 80, 12];
 
-/*
-  QUALE METODO? (una risposta per ogni domanda della traccia)
-  Voglio:
-  Metodo:
-  Restituisce:
+const prezziScontati = prezziOriginali.map((prezzo) => prezzo - ((prezzo * 20) / 100));
 
-  STEPS
-  1 -
-  2 -
-  3 -
-*/
-
-// # Il tuo codice
-
-
-// # Le prove: una riga di console.log per ogni caso di "Come verifichi"
-
+console.log(prezziScontati);
+console.log(prezziOriginali);

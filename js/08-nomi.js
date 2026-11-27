@@ -4,20 +4,6 @@
 // # I dati: sono già pronti, non cambiarli. Per le altre prove di "Come verifichi" aggiungi un array sotto.
 const nomiIscritti = ['Al', 'Ugo', 'Marta', 'Federico', 'Lia', 'Giovanni', 'Elena', 'Bo'];
 
-/*
-  QUALE METODO? (una risposta per ogni domanda della traccia)
-  Voglio:
-  Metodo:
-  Restituisce:
-
-  STEPS
-  1 -
-  2 -
-  3 -
-*/
-
-// # Il tuo codice
-
-
-// # Le prove: una riga di console.log per ogni caso di "Come verifichi"
+const nomiPerIlBadge = nomiIscritti.filter((nomi) => nomi.length <= 5 && nomi.length >= 3);
+console.log(nomiPerIlBadge);
 
